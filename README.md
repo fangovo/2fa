@@ -304,4 +304,3 @@ The detailed guides below are in Simplified Chinese. For instructions in English
 Made with ❤️ by [wuzf](https://github.com/wuzf)
 
 </div>
-
